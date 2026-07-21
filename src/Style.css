@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.wrapper {
+    height: 100vh;
+    width: 100vw;
+    background-color:#ffffff;
+
+}
+
+.header-wrapper {
+    
+    width: 100vw;
+    height: 8vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+
+}
+
+.links {
+  
+    height: 100%;
+    width: 40vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-weight: 600;
+}
+
+.icons {
+    height: 100%;
+    width: 7vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
